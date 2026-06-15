@@ -1,0 +1,16 @@
+{
+  "name": "social-media-fact-checker",
+  "owner": {
+    "name": "Adam Hodoši"
+  },
+  "plugins": [
+    {
+      "name": "social-fact-check",
+      "source": {
+        "source": "github",
+        "repo": "hodoshia/social-media-fact-checker"
+      },
+      "description": "Fact-check social media post drafts before publishing and catch AI hallucinations (fabricated stats, laws, sources, quotes), with source verification in the brand's voice."
+    }
+  ]
+}

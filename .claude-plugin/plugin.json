@@ -1,0 +1,11 @@
+{
+  "name": "social-fact-check",
+  "description": "Fact-check social media post drafts before publishing and catch AI hallucinations (fabricated stats, laws, sources, quotes), with source verification in the brand's voice.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Adam Hodoši"
+  },
+  "homepage": "https://github.com/hodoshia/social-media-fact-checker",
+  "repository": "https://github.com/hodoshia/social-media-fact-checker",
+  "license": "MIT"
+}

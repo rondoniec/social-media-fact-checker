@@ -25,13 +25,25 @@ Posting a wrong figure, a misquoted law, or a "proposal" stated as "approved" is
 
 ## Install
 
-Copy the skill folder into your Claude Code skills directory:
+This repo is a Claude Code plugin and its own marketplace. Inside Claude Code:
 
-```bash
-cp -r social-fact-check ~/.claude/skills/
+```text
+/plugin marketplace add hodoshia/social-media-fact-checker
+/plugin install social-fact-check@social-media-fact-checker
+/reload-plugins
 ```
 
-(Project-scoped install: copy it into `.claude/skills/` inside a project instead.)
+Verify with `/plugin list`. The skill is then available as `social-fact-check`.
+
+### Manual install (no plugin system)
+
+Copy the skill folder into your Claude Code skills directory instead:
+
+```bash
+git clone https://github.com/hodoshia/social-media-fact-checker /tmp/sfc \
+  && cp -r /tmp/sfc/skills/social-fact-check ~/.claude/skills/ \
+  && rm -rf /tmp/sfc
+```
 
 Restart Claude Code (skills load at session start).
 
