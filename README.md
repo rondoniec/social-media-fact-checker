@@ -59,6 +59,35 @@ or invoke it directly:
 
 The skill picks up the brand and voice from your project context (e.g. a `CLAUDE.md`, brand or voice guide). The corrected version comes back in the draft's language and the brand's tone.
 
+## Example
+
+**Draft pasted in (AI-written LinkedIn post):**
+
+> AI adoption is exploding. A recent Gartner report found that 87% of companies will fully replace their support teams with AI by 2026. That is why our platform is the only way to stay competitive. Book a demo today.
+
+**What the skill returns:**
+
+Verdict table
+
+| # | Claim (quote) | Type | Verdict | Source |
+|---|---|---|---|---|
+| 1 | "a recent Gartner report found that 87% of companies will fully replace their support teams with AI by 2026" | FACT | WRONG / hallucinated | No such Gartner figure exists. Tier 1-2 search finds no 87% or "fully replace by 2026" claim. Classic fabricated citation. |
+| 2 | "our platform is the only way to stay competitive" | EDITORIAL | OPINION (overstatement) | "the only way" is unsupported. |
+| 3 | "AI adoption is exploding" | EDITORIAL | OPINION (acceptable) | Vague but fine as framing. |
+
+Required changes
+- Remove the fabricated Gartner statistic, or replace it with a real, cited figure.
+- Soften "the only way" to a defensible claim.
+
+Cleared version
+
+> AI adoption is accelerating, and support teams are a common starting point. Our platform helps you keep up without rebuilding your stack. Book a demo today.
+
+Residual risks
+- If you want a stat in the post, supply a real source and the skill will verify the exact number and wording before it goes back in.
+
+This is the core value: the 87% Gartner line reads perfectly and is simply invented. The skill catches it before it reaches your audience.
+
 ## Customize
 
 - Point it at your brand voice: keep a voice/style guide in the project so the cleared version matches your tone.
