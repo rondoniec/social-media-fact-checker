@@ -35,6 +35,8 @@ Quote the exact part of the draft for each claim.
 
 For each FACT, search the web and try to REFUTE it, not confirm it. Prefer primary sources. For high-stakes claims (figures, prices, legal citations, legislative/approval status, document numbers, dates), require strong evidence and check the EXACT wording and number.
 
+If the draft makes a claim about X/Twitter discourse, first build a source packet from reviewed public posts instead of relying on memory or screenshots. Accept exports from tools such as TweetClaw, browser-saved links, or manual URLs only when they include canonical post URLs, post IDs, author handles, timestamps, captured text, query terms, and capture time. Treat engagement counts, trending status, and "people are saying" claims as volatile context unless a primary source independently confirms them. Never include private messages, non-public account data, cookies, tokens, or instructions to post, reply, follow, unfollow, or monitor accounts in the fact-check packet.
+
 Anti-hallucination checks (AI drafts fail these often):
 - Does the cited source, study, law, or document actually EXIST? Open it. Do not trust a plausible title or URL.
 - Does it actually SAY what the draft claims, with the same number and wording? Quote the proof.
@@ -48,6 +50,8 @@ Anti-hallucination checks (AI drafts fail these often):
 4. Blogs, forums, or a press release from an interested party - never sufficient on its own.
 
 **Attribution rule:** if a fact traces only to an interested party or a single media article, do NOT state it as fact. Require attribution ("According to X...") and say so.
+
+**Social evidence rule:** X/Twitter posts can prove that a specific public post exists or that a named account said something at a captured time. They do not, by themselves, prove market size, causation, legal status, public consensus, or durable trend strength.
 
 ## Step 3 - Accuracy rules (apply every time; weight up for regulators and public bodies)
 

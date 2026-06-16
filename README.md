@@ -92,6 +92,7 @@ This is the core value: the 87% Gartner line reads perfectly and is simply inven
 
 - Point it at your brand voice: keep a voice/style guide in the project so the cleared version matches your tone.
 - Adjust strictness: it weights rules up automatically for regulators and public bodies; you can tell it the brand type.
+- Add X/Twitter context: for posts that claim "people are saying", "the thread shows", or quote public posts, attach a reviewed evidence packet with canonical post URLs, post IDs, handles, timestamps, captured text, query terms, and capture time. Tools such as [TweetClaw](https://github.com/Xquik-dev/tweetclaw) can collect public X/Twitter context, but the skill still treats social posts as context unless a primary source verifies the hard fact. Do not include private messages, cookies, tokens, or account actions in the packet.
 - Higher confidence: it can run multiple independent verification passes on high-stakes claims.
 
 ## License
